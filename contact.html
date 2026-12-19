@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Kashvi Sharma</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<nav aria-label="Main navigation"><span class="brand">Kashvi Sharma</span><div class="links"><a href="index.html">Home</a><a href="about.html">About Me</a><a href="skills.html">Skills &amp; Interests</a><a href="work.html">Work</a><a href="career.html">Career Goals</a><a href="contact.html" class="active" aria-current="page">Contact</a></div></nav>
+<main class="container" id="main-content">
+<section class="page" id="contact">
+<div class="card"><h2>Contact Information</h2>
+<p>You can reach me using the details below, or send a message with the form.</p>
+<ul class="info">
+<!-- SAMPLE DETAILS: replace these with your real contact details -->
+<li><b>Email:</b> <a href="mailto:kashvi.sharma@example.com">kashvi.sharma@example.com</a></li>
+<li><b>Phone:</b> +91 90000 12345</li>
+<li><b>University:</b> Graphic Era Deemed to be University</li>
+<li><b>GitHub:</b> github.com/kashvi-sharma</li>
+<li><b>LinkedIn:</b> linkedin.com/in/kashvi-sharma</li>
+</ul></div>
+<div class="card"><h2>Contact Me</h2>
+  <p id="liveGreeting" class="greet" role="status" aria-live="polite"></p>
+  <form id="contactForm" novalidate>
+    <label for="name">Name *</label>
+    <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required aria-describedby="nameErr"><div class="error" id="nameErr" aria-live="polite"></div>
+    <label for="email">Email *</label>
+    <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required aria-describedby="emailErr"><div class="error" id="emailErr" aria-live="polite"></div>
+    <label for="date">Important Date (your birthday, an exam date or any special date) *</label>
+    <input type="date" id="date" name="date" required aria-describedby="dateErr"><div class="error" id="dateErr" aria-live="polite"></div>
+    <label for="message">Message *</label>
+    <textarea id="message" name="message" rows="5" placeholder="Write your message" required minlength="5" aria-describedby="msgErr"></textarea><div class="error" id="msgErr" aria-live="polite"></div>
+    <button type="submit">Send Message</button>
+    <p id="formMsg" role="status" aria-live="polite"></p>
+  </form></div>
+<div class="pager"><a href="career.html">Previous</a><span></span></div>
+<a class="back" href="index.html">&larr; Back to Home</a>
+</section>
+</main>
+<footer><p>&copy; 2026 Kashvi Sharma | Thanks for visiting, see you again!</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
